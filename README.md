@@ -25,7 +25,7 @@ I'm a first-year BSIT student building my knowledge and practical skills in cybe
 
 - [x] Set up cybersecurity learning environment
 - [x] Create GitHub account and repository
-- [ ] Cybersecurity fundamentals
+- [x] Cybersecurity fundamentals
 - [ ] Networking fundamentals
 - [ ] Linux fundamentals
 - [ ] Security tools
